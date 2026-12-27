@@ -37,6 +37,18 @@
     h1 { font-size: 1.35rem; margin: 0 0 0.6rem; letter-spacing: -0.02em; }
     p { color: #64748b; font-size: 0.95rem; line-height: 1.7; margin: 0 0 1rem; }
     .note { font-size: 0.8rem; color: #b45309; font-weight: 600; }
+    .download {
+      display: none;
+      margin: 0.4rem 0 0.2rem;
+      padding: 0.85rem 1.2rem;
+      border-radius: 12px;
+      background: var(--accent);
+      color: #fff;
+      font-weight: 700;
+      font-size: 0.95rem;
+      text-decoration: none;
+    }
+    .download.show { display: inline-block; }
     .home { display: inline-block; margin-top: 1.25rem; color: var(--accent); font-weight: 700; font-size: 0.9rem; text-decoration: none; }
   </style>
 </head>
@@ -45,6 +57,7 @@
     <a href="index.html"><img class="logo" src="N-FNIT%20Logo.png?v=2" alt="N-FINIT DEVELOPMENT" /></a>
     <h1 id="title">Preparing your download</h1>
     <p id="message">If you just completed checkout, your Windows installer should start downloading automatically.</p>
+    <a class="download" id="download-btn" href="#">Download Windows installer</a>
     <p class="note">Windows only &mdash; not available for Mac.</p>
     <a class="home" href="index.html">Return to homepage</a>
   </div>
@@ -72,6 +85,7 @@
       var item = files[product];
       var title = document.getElementById('title');
       var message = document.getElementById('message');
+      var downloadBtn = document.getElementById('download-btn');
 
       if (!item || (!isLocal && !paid)) {
         title.textContent = 'Download unavailable';
@@ -79,12 +93,26 @@
         return;
       }
 
-      var fileUrl = (isLocal ? 'downloads/' : 'https://github.com/onemoresn/nfinitdevelopment/raw/main/downloads/') + item.name;
+      var fileUrl = isLocal
+        ? 'downloads/' + item.name
+        : 'https://media.githubusercontent.com/media/onemoresn/nfinitdevelopment/main/downloads/' + item.name;
+
+      function startDownload() {
+        var link = document.createElement('a');
+        link.href = fileUrl;
+        link.download = item.name;
+        link.rel = 'noopener';
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+      }
+
       title.textContent = 'Thank you for your purchase';
-      message.textContent = 'Your ' + item.label + ' Windows installer is starting. Keep this window open until the download begins.';
-      window.setTimeout(function () {
-        window.location.assign(fileUrl);
-      }, 600);
+      message.textContent = 'Your ' + item.label + ' Windows installer is starting. If the download does not begin, use the button below.';
+      downloadBtn.href = fileUrl;
+      downloadBtn.setAttribute('download', item.name);
+      downloadBtn.classList.add('show');
+      window.setTimeout(startDownload, 600);
     })();
   </script>
 </body>
