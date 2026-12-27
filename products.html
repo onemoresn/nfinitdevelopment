@@ -164,8 +164,42 @@
 
     <div class="prod-grid">
 
-      <!-- ── Orion ──────────────────────────────────────── -->
+      <!-- ── CloudLite ──────────────────────────────────── -->
       <div class="fade-up">
+        <div class="prod-card" data-tilt="2.5">
+          <div class="prod-card-media" aria-hidden="true">
+            <img src="CloudLiteIcon.png" alt="" />
+          </div>
+          <div class="prod-card-body">
+            <div class="prod-head">
+              <div class="prod-card-icon" aria-hidden="true"><img src="CloudLiteIcon.png" alt="" /></div>
+              <h2 class="prod-title">CloudLite</h2>
+            </div>
+            <p class="prod-desc">Windows desktop AI IDE that runs Gemma 4 E2B locally with LiteRT-LM. Chat and Developer mode on your PC, with a one-time license for the official Windows build.</p>
+            <div class="tags">
+              <span class="tag-pill">Desktop App</span>
+              <span class="tag-pill">Windows</span>
+              <span class="tag-pill">AI IDE</span>
+            </div>
+            <div class="prod-foot">
+              <div>
+                <div class="prod-price">$30.00</div>
+                <div class="prod-price-note">one-time purchase</div>
+                <div class="windows-note">Windows download only &mdash; not available for Mac</div>
+              </div>
+              <button class="btn-primary product-buy-btn"
+                data-name="CloudLite"
+                data-price="$30.00"
+                data-desc="Windows desktop AI IDE that runs Gemma 4 E2B locally with LiteRT-LM. Chat and Developer mode on your PC."
+                data-stripe-key="cloudlite"
+                data-platform="windows">Buy Now &middot; $30.00</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── Orion ──────────────────────────────────────── -->
+      <div class="fade-up d1">
         <div class="prod-card" data-tilt="2.5">
           <div class="prod-card-media" aria-hidden="true">
             <img src="OrionIcon.png" alt="" />
@@ -574,6 +608,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
   /* ── PAYMENT MODAL ──────────────────────────────── */
   var STRIPE_LINKS = {
+    'cloudlite':    'https://buy.stripe.com/28E8wQ1AJ85z4xjggF2Ji04',
     'orion':        'https://buy.stripe.com/aFafZia7ffy1bZLaWl2Ji03',
     'mapplot':      'https://buy.stripe.com/6oUaEY5QZdpT0h36G52Ji02',
     'jeopardy':     'https://buy.stripe.com/REPLACE_WITH_JEOPARDY_LINK',
