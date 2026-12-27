@@ -30,7 +30,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="assets/css/site.css?v=1" />
+  <link rel="stylesheet" href="assets/css/site.css?v=2" />
 </head>
 <body>
 
@@ -143,6 +143,7 @@
     <div class="hero-jump hero-intro" style="--a:0.85s;">
       <a href="#apps">Apps &amp; SaaS <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg></a>
       <a href="#websites">Website Templates <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg></a>
+      <a href="#reviews">Customer Reviews <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg></a>
     </div>
   </div>
 </section>
@@ -487,6 +488,71 @@
 
     </div>
 
+  </div>
+</section>
+
+<section class="reviews" id="reviews" aria-labelledby="reviews-heading">
+  <div class="wrap">
+    <div class="catalog-heading">
+      <div>
+        <span class="section-label">Customer Reviews</span>
+        <h2 id="reviews-heading" class="section-title">Ratings from people who use these products</h2>
+      </div>
+      <p class="lead">Each product shows its customer rating. Read published reviews, or submit your own rating and review.</p>
+    </div>
+
+    <div class="reviews-grid">
+      <div>
+        <div class="review-toolbar">
+          <label for="review-filter">Show reviews for</label>
+          <select id="review-filter">
+            <option value="">All products</option>
+          </select>
+        </div>
+        <p class="review-empty" id="review-empty">No customer reviews have been published yet.</p>
+        <div class="review-list" id="review-list"></div>
+      </div>
+
+      <div class="review-form">
+        <h3>Write a review</h3>
+        <p class="lead">Choose a product, give it a star rating, and submit your review.</p>
+        <p class="review-success" id="review-success" hidden>Thank you. Your review was submitted and will appear here after it is published.</p>
+        <form id="review-form" novalidate>
+          <div class="field">
+            <label for="review-product">Product</label>
+            <select id="review-product" name="product" required>
+              <option value="">Choose a product</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="review-name">Name</label>
+            <input type="text" id="review-name" name="name" maxlength="80" autocomplete="name" required />
+          </div>
+          <div class="field">
+            <label for="review-email">Email</label>
+            <input type="email" id="review-email" name="email" autocomplete="email" required />
+          </div>
+          <div class="field">
+            <span class="review-rating-label" id="review-rating-label">Rating</span>
+            <div class="review-stars" role="radiogroup" aria-labelledby="review-rating-label">
+              <input type="radio" id="review-star-5" name="review-rating" value="5" aria-label="5 stars" /><label for="review-star-5" title="5 stars">★</label>
+              <input type="radio" id="review-star-4" name="review-rating" value="4" aria-label="4 stars" /><label for="review-star-4" title="4 stars">★</label>
+              <input type="radio" id="review-star-3" name="review-rating" value="3" aria-label="3 stars" /><label for="review-star-3" title="3 stars">★</label>
+              <input type="radio" id="review-star-2" name="review-rating" value="2" aria-label="2 stars" /><label for="review-star-2" title="2 stars">★</label>
+              <input type="radio" id="review-star-1" name="review-rating" value="1" aria-label="1 star" /><label for="review-star-1" title="1 star">★</label>
+            </div>
+          </div>
+          <div class="field">
+            <label for="review-text">Review</label>
+            <textarea id="review-text" name="review" rows="5" maxlength="800" required></textarea>
+          </div>
+          <p class="review-error" id="review-error" role="alert" hidden></p>
+          <input type="text" id="review-honey" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute; left:-9999px; opacity:0; height:0; width:0;" />
+          <button type="submit" class="btn-primary" id="review-submit">Submit review</button>
+        </form>
+      </div>
+    </div>
+
     <!-- Bottom CTA -->
     <div class="cta-band fade-up">
       <p>After purchase, we&rsquo;ll send your download link and deployment guide within one business day.</p>
@@ -599,6 +665,7 @@
 
 
 <script src="assets/js/site.js?v=1"></script>
+<script src="assets/js/reviews.js?v=3"></script>
 
 <!-- ═══════════════════════════════════════════════════
      JAVASCRIPT

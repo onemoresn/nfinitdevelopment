@@ -1107,6 +1107,49 @@ footer { position: relative; background: #070c17; color: #fff; padding: clamp(4r
 .prod-card-icon img { width: 100%; height: 100%; object-fit: contain; }
 .prod-title { font-family: var(--display); font-size: 1.06rem; font-weight: 600; letter-spacing: -0.01em; line-height: 1.3; color: var(--text); }
 .prod-desc { flex: 1; color: var(--muted); font-size: 0.88rem; line-height: 1.72; margin-bottom: 1rem; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+.product-rating { display: inline-flex; align-items: center; gap: 0.45rem; margin: -0.15rem 0 0.8rem; color: var(--muted); text-decoration: none; font-size: 0.78rem; }
+.product-rating:hover { color: var(--accent); }
+.product-rating.is-compact { margin: 0.28rem 0 0; font-size: 0.72rem; }
+.rating { display: inline-flex; align-items: center; gap: 0.4rem; }
+.rating-stars { display: inline-flex; gap: 1px; color: #d5d0c6; letter-spacing: 0; line-height: 1; }
+.rating-star.is-on, .rating-star.is-half { color: #c4922a; }
+.product-rating-meta { font-weight: 600; }
+.fan-meta .product-rating { display: flex; margin-top: 0.35rem; color: rgba(255, 255, 255, 0.82); }
+.reviews { background: #fff; padding: clamp(4rem, 8vw, 6.5rem) 0; border-top: 1px solid var(--line); }
+#reviews { scroll-margin-top: 6rem; }
+.reviews-grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 1.5rem; align-items: start; }
+@media (max-width: 900px) { .reviews-grid { grid-template-columns: 1fr; } }
+.review-toolbar { display: flex; justify-content: space-between; gap: 1rem; align-items: center; margin: 1.4rem 0 1rem; }
+.review-toolbar label { font-size: 0.82rem; font-weight: 600; color: var(--muted); }
+.review-toolbar select, .review-form select, .review-form input, .review-form textarea {
+  width: 100%;
+  font: inherit;
+  color: var(--text);
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 0.8rem 0.95rem;
+}
+.review-toolbar select { width: auto; min-width: 220px; }
+.review-list { display: flex; flex-direction: column; gap: 0.9rem; }
+.review-card { border: 1px solid var(--line); border-radius: 18px; padding: 1rem 1.1rem; background: var(--paper); }
+.review-card-top { display: flex; justify-content: space-between; gap: 0.75rem; margin-bottom: 0.35rem; }
+.review-card-top span, .review-card time { color: var(--muted); font-size: 0.78rem; }
+.review-card p { color: var(--text); font-size: 0.92rem; line-height: 1.65; margin: 0.45rem 0; }
+.review-empty { color: var(--muted); font-size: 0.92rem; line-height: 1.6; }
+.review-form { border: 1px solid var(--line); border-radius: 24px; padding: 1.35rem 1.3rem 1.45rem; background: var(--paper); }
+.review-form h3 { font-family: var(--display); font-size: 1.2rem; margin-bottom: 0.35rem; }
+.review-form .lead { margin-bottom: 1rem; }
+.review-form .field { margin-bottom: 0.9rem; }
+.review-form label { display: block; font-size: 0.8rem; font-weight: 600; color: var(--muted); margin-bottom: 0.4rem; }
+.review-stars { display: flex; flex-direction: row-reverse; justify-content: flex-end; gap: 0.15rem; }
+.review-stars input { position: absolute; opacity: 0; pointer-events: none; }
+.review-stars label { margin: 0; font-size: 1.45rem; color: #d5d0c6; cursor: pointer; }
+.review-stars input:checked ~ label, .review-stars label:hover, .review-stars label:hover ~ label { color: #c4922a; }
+.review-form .btn-primary { width: 100%; justify-content: center; }
+.review-error { color: #9f1239; background: #fff1f2; border: 1px solid #fecdd3; border-radius: 12px; padding: 0.7rem 0.85rem; font-size: 0.84rem; margin-bottom: 0.8rem; }
+.review-success { border: 1px solid rgba(58, 138, 108, 0.28); background: #f3faf7; color: #1f6b52; border-radius: 16px; padding: 1rem 1.05rem; line-height: 1.6; }
 .prod-card-body .tags { margin-bottom: 1.15rem; }
 .prod-foot { margin-top: auto; padding-top: 1.15rem; border-top: 1px solid var(--line); display: flex; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; gap: 1rem; }
 .prod-price { font-family: var(--display); font-size: 1.3rem; font-weight: 600; letter-spacing: -0.02em; line-height: 1.1; color: var(--text); }
