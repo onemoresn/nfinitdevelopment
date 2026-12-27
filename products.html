@@ -199,40 +199,6 @@
         </div>
       </div>
 
-      <!-- ── Orion ──────────────────────────────────────── -->
-      <div class="fade-up d1">
-        <div class="prod-card" data-tilt="2.5">
-          <div class="prod-card-media" aria-hidden="true">
-            <img src="OrionIcon.png" alt="" />
-          </div>
-          <div class="prod-card-body">
-            <div class="prod-head">
-              <div class="prod-card-icon" aria-hidden="true"><img src="OrionIcon.png" alt="" /></div>
-              <h2 class="prod-title">Orion</h2>
-            </div>
-            <p class="prod-desc">Windows desktop companion that chats with Google&rsquo;s Gemma 4 on your PC through Ollama &mdash; no account required. Ask questions, attach screenshots, and build simple pages with a live preview.</p>
-            <div class="tags">
-              <span class="tag-pill">Desktop App</span>
-              <span class="tag-pill">Windows</span>
-              <span class="tag-pill">AI Chat</span>
-            </div>
-            <div class="prod-foot">
-              <div>
-                <div class="prod-price">$9.99</div>
-                <div class="prod-price-note">one-time purchase</div>
-                <div class="windows-note">Windows download only &mdash; not available for Mac</div>
-              </div>
-              <button class="btn-primary product-buy-btn"
-                data-name="Orion"
-                data-price="$9.99"
-                data-desc="Windows desktop companion that chats with Google’s Gemma 4 on your PC through Ollama — no account required."
-                data-stripe-key="orion"
-                data-platform="windows">Buy Now &middot; $9.99</button>
-            </div>
-          </div>
-        </div>
-      </div>
-
       <!-- ── Jeopardy Employee Engagement App ───────────── -->
       <div class="fade-up d1">
         <div class="prod-card" data-tilt="2.5">
@@ -258,38 +224,6 @@
                 data-price="Request Quote"
                 data-desc="Real-time interactive Jeopardy-style game for employee engagement events with live scoring."
                 data-stripe-key="jeopardy">Request Quote</button>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- ── Map Plot App ────────────────────────────────── -->
-      <div class="fade-up d2">
-        <div class="prod-card" data-tilt="2.5">
-          <video src="DemoMapPlotApp.mp4" controls preload="metadata" playsinline aria-label="Demo: Map Plot App"></video>
-          <div class="prod-card-body">
-            <div class="prod-head">
-              <div class="prod-card-icon" aria-hidden="true"><img src="MapPlotIcon.png" alt="" /></div>
-              <h2 class="prod-title">Map Plot App</h2>
-            </div>
-            <p class="prod-desc">Interactive real-time map for team ice breakers &mdash; participants pin their location live from any device with a shared database keeping everyone in sync.</p>
-            <div class="tags">
-              <span class="tag-pill">Desktop App</span>
-              <span class="tag-pill">Windows</span>
-              <span class="tag-pill">Real-Time</span>
-            </div>
-            <div class="prod-foot">
-              <div>
-                <div class="prod-price">$9.99</div>
-                <div class="prod-price-note">one-time purchase</div>
-                <div class="windows-note">Windows download only &mdash; not available for Mac</div>
-              </div>
-              <button class="btn-primary product-buy-btn"
-                data-name="Map Plot App"
-                data-price="$9.99"
-                data-desc="Real-time interactive staff map for team ice breakers. Participants pin where they’re from on a live map — Windows download only."
-                data-stripe-key="mapplot"
-                data-platform="windows">Buy Now &middot; $9.99</button>
             </div>
           </div>
         </div>
@@ -665,7 +599,7 @@
 
 
 <script src="assets/js/site.js?v=1"></script>
-<script src="assets/js/reviews.js?v=3"></script>
+<script src="assets/js/reviews.js?v=4"></script>
 
 <!-- ═══════════════════════════════════════════════════
      JAVASCRIPT
@@ -676,8 +610,6 @@ document.addEventListener('DOMContentLoaded', function () {
   /* ── PAYMENT MODAL ──────────────────────────────── */
   var STRIPE_LINKS = {
     'cloudlite':    'https://buy.stripe.com/6oU7sM5QZbhL9RDe8x2Ji05',
-    'orion':        'https://buy.stripe.com/aFafZia7ffy1bZLaWl2Ji03',
-    'mapplot':      'https://buy.stripe.com/6oUaEY5QZdpT0h36G52Ji02',
     'jeopardy':     'https://buy.stripe.com/REPLACE_WITH_JEOPARDY_LINK',
     'servicereq':   'https://buy.stripe.com/REPLACE_WITH_SERVICEREQ_LINK',
     'taekwondo':    'https://buy.stripe.com/REPLACE_WITH_TAEKWONDO_LINK',

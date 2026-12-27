@@ -5,9 +5,7 @@
   var CONTACT_EMAIL = 'sm@nfinitdevelopment.com';
   var PRODUCTS = [
     { id: 'cloudlite', name: 'CloudLite', aliases: ['CloudLite'] },
-    { id: 'orion', name: 'Orion', aliases: ['Orion'] },
     { id: 'jeopardy', name: 'Jeopardy Employee Engagement App', aliases: ['Jeopardy Employee Engagement App', 'Jeopardy App'] },
-    { id: 'mapplot', name: 'Map Plot App', aliases: ['Map Plot App'] },
     { id: 'servicereq', name: 'Service Request App', aliases: ['Service Request App'] },
     { id: 'taekwondo', name: 'Taekwondo Student Management App', aliases: ['Taekwondo Student Management App', 'Taekwondo Mgmt App'] },
     { id: 'photographer', name: 'Photographer Website', aliases: ['Photographer Website', 'Photographer Site'] },
