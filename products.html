@@ -21,126 +21,44 @@
   <script src="/sitecommand-beacon.js" async></script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Products — N-FINIT DEVELOPMENT</title>
+  <title>Products — N-Finit Development LLC</title>
   <link rel="icon" href="data:,">
-  <meta name="description" content="Browse N-FINIT DEVELOPMENT ready-made apps and website templates. Photographer, landscaping, and steakhouse sites available to view and request a quote." />
+  <meta name="description" content="Browse N-Finit Development LLC ready-made apps and website templates. Photographer, landscaping, and steakhouse sites available to view and request a quote." />
   <meta name="theme-color" content="#0a1120" />
   <script>document.documentElement.classList.add('js');</script>
 
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/css/site.css?v=2" />
+  <link rel="preload" href="assets/lab/space-grotesk.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="assets/css/lab.css" />
+  <script defer src="assets/js/lab.js"></script>
 </head>
-<body>
+<body class="lab-catalog">
+<header class="lab-bar">
+  <a class="lab-brand" href="index.html#hero" aria-label="N-Finit Development LLC home">
+    <svg width="40" height="46" viewBox="0 0 40 46" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="4.4" stroke-linejoin="round">
+      <path d="M12 31 3 40V5l24 22M28 15l9-9v35L13 18"/>
+    </svg>
+    <span>N-Finit <small>Development LLC</small></span>
+  </a>
+  <nav aria-label="Main navigation" id="tour-nav">
+      <a href="index.html#services">Services</a>
+      <a href="index.html#portfolio">Portfolio</a>
+      <a href="index.html#about">About</a>
+      <a href="index.html#why-n-finit">Why N-Finit</a>
+      <a href="index.html#youtube">YouTube</a>
+      <a href="products.html" aria-current="page">Products</a>
+  </nav>
+  <a class="lab-contact" href="index.html#contact">Get in touch
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg>
+  </a>
+  <button id="tour-menu" aria-controls="tour-nav" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span></button>
+</header>
 
-<div id="scroll-progress" aria-hidden="true"></div>
-
-<!-- ═══════════════════════════════════════════════════
-     STICKY NAVIGATION
-═══════════════════════════════════════════════════ -->
-<nav id="navbar" class="transparent" role="navigation" aria-label="Main navigation">
-  <div class="nav-shell">
-    <a href="index.html" class="nav-logo" aria-label="N-FINIT DEVELOPMENT home">
-      <img src="N-FNIT%20Logo.png?v=2" alt="N-FINIT DEVELOPMENT" />
-    </a>
-
-    <div class="nav-links" role="list">
-      <a href="index.html#services"    class="nav-link" role="listitem">Services</a>
-      <a href="index.html#portfolio"   class="nav-link" role="listitem">Portfolio</a>
-      <a href="products.html"          class="nav-link active" role="listitem">Products</a>
-      <a href="index.html#about"       class="nav-link" role="listitem">About</a>
-      <a href="index.html#why-n-finit" class="nav-link" role="listitem">Why N-FINIT</a>
-      <a href="index.html#contact"     class="nav-link" role="listitem">Contact</a>
-    </div>
-
-    <a href="index.html#contact" class="btn-primary nav-cta" data-magnetic>Get a Free Quote</a>
-
-    <button class="hamburger" id="ham-btn" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-menu">
-      <span></span><span></span><span></span>
-    </button>
-  </div>
-
-  <div id="mobile-menu" role="menu" aria-label="Mobile navigation">
-    <a href="index.html#services"    class="nav-link" role="menuitem">Services</a>
-    <a href="index.html#portfolio"   class="nav-link" role="menuitem">Portfolio</a>
-    <a href="products.html"          class="nav-link active" role="menuitem">Products</a>
-    <a href="index.html#about"       class="nav-link" role="menuitem">About</a>
-    <a href="index.html#why-n-finit" class="nav-link" role="menuitem">Why N-FINIT</a>
-    <a href="index.html#contact"     class="nav-link" role="menuitem">Contact</a>
-    <a href="index.html#contact" class="btn-primary" role="menuitem">Get a Free Quote</a>
-  </div>
-</nav>
-
-
-<!-- ═══════════════════════════════════════════════════
-     PAGE HERO
-═══════════════════════════════════════════════════ -->
-<section class="page-hero" aria-labelledby="products-page-heading">
-  <div class="wall" aria-hidden="true">
-    <div class="wall-plane">
-      <div class="wall-col">
-        <img src="assets/img/svc-websites.jpg" alt="" decoding="async" />
-        <img src="templates/photographer/assets/hero_cinematic.png" alt="" decoding="async" />
-        <img src="assets/img/serve-nonprofit.jpg" alt="" decoding="async" />
-        <img src="assets/img/svc-websites.jpg" alt="" decoding="async" />
-        <img src="templates/photographer/assets/hero_cinematic.png" alt="" decoding="async" />
-        <img src="assets/img/serve-nonprofit.jpg" alt="" decoding="async" />
-      </div>
-      <div class="wall-col">
-        <img src="templates/steakhouse/images/hero.png" alt="" decoding="async" />
-        <img src="assets/img/svc-power-platform.jpg" alt="" decoding="async" />
-        <img src="templates/steakhouse/images/table.png" alt="" decoding="async" />
-        <img src="templates/steakhouse/images/hero.png" alt="" decoding="async" />
-        <img src="assets/img/svc-power-platform.jpg" alt="" decoding="async" />
-        <img src="templates/steakhouse/images/table.png" alt="" decoding="async" />
-      </div>
-      <div class="wall-col">
-        <img src="assets/img/svc-ai-delivery.jpg" alt="" decoding="async" />
-        <img src="templates/photographer/assets/service_portrait.png" alt="" decoding="async" />
-        <img src="assets/img/hero-studio.jpg" alt="" decoding="async" />
-        <img src="assets/img/svc-ai-delivery.jpg" alt="" decoding="async" />
-        <img src="templates/photographer/assets/service_portrait.png" alt="" decoding="async" />
-        <img src="assets/img/hero-studio.jpg" alt="" decoding="async" />
-      </div>
-      <div class="wall-col">
-        <img src="templates/landscaping/images/hero-landscape.jpg" alt="" decoding="async" />
-        <img src="assets/img/svc-secure-apps.jpg" alt="" decoding="async" />
-        <img src="templates/photographer/assets/about_photographer.png" alt="" decoding="async" />
-        <img src="templates/landscaping/images/hero-landscape.jpg" alt="" decoding="async" />
-        <img src="assets/img/svc-secure-apps.jpg" alt="" decoding="async" />
-        <img src="templates/photographer/assets/about_photographer.png" alt="" decoding="async" />
-      </div>
-      <div class="wall-col">
-        <img src="assets/img/serve-small-business.jpg" alt="" decoding="async" />
-        <img src="templates/steakhouse/images/ribeye.png" alt="" decoding="async" />
-        <img src="assets/img/serve-professional.jpg" alt="" decoding="async" />
-        <img src="assets/img/serve-small-business.jpg" alt="" decoding="async" />
-        <img src="templates/steakhouse/images/ribeye.png" alt="" decoding="async" />
-        <img src="assets/img/serve-professional.jpg" alt="" decoding="async" />
-      </div>
-      <div class="wall-col">
-        <img src="templates/landscaping/images/service-irrigation.jpg" alt="" decoding="async" />
-        <img src="assets/img/contact-discovery.jpg" alt="" decoding="async" />
-        <img src="assets/img/serve-government.jpg" alt="" decoding="async" />
-        <img src="templates/landscaping/images/service-irrigation.jpg" alt="" decoding="async" />
-        <img src="assets/img/contact-discovery.jpg" alt="" decoding="async" />
-        <img src="assets/img/serve-government.jpg" alt="" decoding="async" />
-      </div>
-    </div>
-  </div>
-  <div class="page-hero-shade" aria-hidden="true"></div>
-
-  <div class="wrap wrap-narrow center">
-    <span class="section-label hero-intro" style="--a:0.1s;">Ready-Made Software</span>
-    <h1 id="products-page-heading" class="hero-title page-title">
-      <span class="line" style="--l:0;"><span>Apps &amp; Website</span></span>
-      <span class="line" style="--l:1;"><span><em>Templates</em></span></span>
-    </h1>
-    <p class="lead hero-intro" style="--a:0.7s;">
-      Purpose-built apps and SaaS tools are listed separately from branded website templates. Browse the catalog that fits what you need.
-    </p>
-    <div class="hero-jump hero-intro" style="--a:0.85s;">
+<section class="showroom" aria-labelledby="products-page-heading">
+  <div class="wrap">
+    <span class="kicker"><span class="beacon"></span>From the lab</span>
+    <h1 id="products-page-heading">Apps &amp; website<br><em>templates.</em></h1>
+    <div class="hero-jump">
       <a href="#apps">Apps &amp; SaaS <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg></a>
       <a href="#websites">Website Templates <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg></a>
       <a href="#reviews">Customer Reviews <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg></a>
@@ -569,7 +487,12 @@
 
     <div class="foot-grid">
       <div>
-        <img src="N-FNIT%20Logo.png?v=2" alt="N-FINIT DEVELOPMENT" />
+        <a class="lab-brand" href="index.html#hero" aria-label="N-Finit Development LLC home">
+          <svg width="40" height="46" viewBox="0 0 40 46" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="4.4" stroke-linejoin="round">
+            <path d="M12 31 3 40V5l24 22M28 15l9-9v35L13 18"/>
+          </svg>
+          <span>N-Finit <small>Development LLC</small></span>
+        </a>
         <p class="foot-tag">
           To empower organizations with AI-enhanced, purpose-built software &mdash; delivered simply, securely, and affordably.
         </p>
@@ -585,14 +508,14 @@
       </nav>
 
       <p class="foot-copy">
-        &copy; 2026 N-FINIT DEVELOPMENT<br />
+        &copy; 2026 N-Finit Development LLC<br />
         Virginia<br />
         All Rights Reserved
       </p>
     </div>
 
     <p class="foot-legal">
-      N-FINIT DEVELOPMENT is an independent software development company and is not affiliated with Microsoft Corporation.
+      N-Finit Development LLC is an independent software development company and is not affiliated with Microsoft Corporation.
     </p>
   </div>
 </footer>

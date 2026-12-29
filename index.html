@@ -22,914 +22,197 @@
   <script src="/sitecommand-beacon.js" async></script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>N-FINIT DEVELOPMENT — Purpose-Built Software. One Price. No Subscriptions.</title>
+  <title>N-Finit Development LLC — Purpose-Built Software. One Price. No Subscriptions.</title>
   <link rel="icon" href="data:,">
-  <meta name="description" content="N-FINIT DEVELOPMENT builds AI-enhanced Microsoft Power Platform apps, LLM-powered agent applications, and MSAL-secured web solutions for small businesses, nonprofits, and government contractors — deployed inside your own Microsoft 365 tenant." />
+  <meta name="description" content="N-Finit Development LLC builds AI-enhanced Microsoft Power Platform apps, LLM-powered agent applications, and MSAL-secured web solutions for small businesses, nonprofits, and government contractors — deployed inside your own Microsoft 365 tenant." />
   <meta name="theme-color" content="#0a1120" />
   <script>document.documentElement.classList.add('js');</script>
 
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
-  <link rel="preload" as="image" href="assets/img/hero-studio.jpg" />
-  <link rel="stylesheet" href="assets/css/site.css?v=2" />
+  <link rel="preload" href="assets/lab/space-grotesk.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="assets/css/lab.css" />
+  <script defer src="assets/js/lab.js"></script>
 </head>
-<body>
+<body class="lab-tour">
+<header class="lab-bar">
+  <a class="lab-brand" href="#hero" aria-label="N-Finit Development LLC home">
+    <svg width="40" height="46" viewBox="0 0 40 46" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="4.4" stroke-linejoin="round">
+      <path d="M12 31 3 40V5l24 22M28 15l9-9v35L13 18"/>
+    </svg>
+    <span>N-Finit <small>Development LLC</small></span>
+  </a>
+  <nav aria-label="Main navigation" id="tour-nav">
+      <a href="#services">Services</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#about">About</a>
+      <a href="#why-n-finit">Why N-Finit</a>
+      <a href="#youtube">YouTube</a>
+      <a href="products.html">Products</a>
+  </nav>
+  <a class="lab-contact" href="#contact">Get in touch
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg>
+  </a>
+  <button id="tour-menu" aria-controls="tour-nav" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span></button>
+</header>
 
-<div id="scroll-progress" aria-hidden="true"></div>
+<svg class="lab-symbols" aria-hidden="true" width="0" height="0">
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1Z"/></symbol>
+  <symbol id="i-code" viewBox="0 0 24 24"><path d="m6 7-5 5 5 5m12-10 5 5-5 5M14 4l-4 16"/></symbol>
+  <symbol id="i-robot" viewBox="0 0 24 24"><circle cx="6" cy="13" r="3"/><circle cx="12" cy="5" r="2.5"/><path d="m3.5 11 6.5-7m-1.3 7.8 4.9-5M6 16v2m8-14 5 4m-7 0 4 3m4-4 2 4-2 2m-4-3-1 4 3 1M2 21l1-3h7l1 3Z"/></symbol>
+  <symbol id="i-vr" viewBox="0 0 24 24"><path d="M8 6h8c3 0 5 1 5.4 4l.6 5q0 3-3 3h-2c-2.5 0-3-3-5-3s-2.5 3-5 3H5q-3 0-3-3l.6-5C3 7 5 6 8 6Z"/><path d="M6 11h1m10 0h1"/></symbol>
+  <symbol id="i-ai" viewBox="0 0 24 24"><path d="M12 5a3 3 0 0 0-6 0q-4 1-2.5 5a4 4 0 0 0 0 7Q4 21 7 20a3 3 0 0 0 5-2V5a3 3 0 0 1 6 0q4 1 2.5 5a4 4 0 0 1 0 7Q20 21 17 20a3 3 0 0 1-5-2M6 5q0 2 2 3m10-3q0 2-2 3M8 12q0 3-3 3m11-3q0 3 3 3M9 10q3 1 3 4 0-3 3-4"/></symbol>
+  <symbol id="i-youtube" viewBox="0 0 24 24"><rect x="1.5" y="4.5" width="21" height="15" rx="4"/><path d="M10 8.5v7l6-3.5Z" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-print" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7l9-5ZM3 7l9 5 9-5m-9 5v10M7.5 4.5l9 5"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M7 4.9q0-1.4 1.3-.7l12 7q1.2.8 0 1.6l-12 7q-1.3.7-1.3-.7Z"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 3v18m-7-7 7 7 7-7"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+</svg>
 
-<!-- ═══════════════════════════════════════════════════
-     STICKY NAVIGATION
-═══════════════════════════════════════════════════ -->
-<nav id="navbar" class="transparent" role="navigation" aria-label="Main navigation">
-  <div class="nav-shell">
-    <a href="#" class="nav-logo" aria-label="N-FINIT DEVELOPMENT home">
-      <img src="N-FNIT%20Logo.png?v=2" alt="N-FINIT DEVELOPMENT" />
-    </a>
-
-    <div class="nav-links" role="list">
-      <a href="#services" class="nav-link" role="listitem">Services</a>
-      <a href="#portfolio" class="nav-link" role="listitem">Portfolio</a>
-      <a href="products.html" class="nav-link" role="listitem">Products</a>
-      <a href="#about" class="nav-link" role="listitem">About</a>
-      <a href="#why-n-finit" class="nav-link" role="listitem">Why N-FINIT</a>
-      <a href="#contact" class="nav-link" role="listitem">Contact</a>
-    </div>
-
-    <a href="#contact" class="btn-primary nav-cta" data-magnetic>Get a Free Quote</a>
-
-    <button class="hamburger" id="ham-btn" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-menu">
-      <span></span><span></span><span></span>
-    </button>
-  </div>
-
-  <div id="mobile-menu" role="menu" aria-label="Mobile navigation">
-    <a href="#services"    class="nav-link" role="menuitem">Services</a>
-    <a href="#portfolio"   class="nav-link" role="menuitem">Portfolio</a>
-    <a href="products.html" class="nav-link" role="menuitem">Products</a>
-    <a href="#about"       class="nav-link" role="menuitem">About</a>
-    <a href="#why-n-finit" class="nav-link" role="menuitem">Why N-FINIT</a>
-    <a href="#contact"     class="nav-link" role="menuitem">Contact</a>
-    <a href="#contact" class="btn-primary" role="menuitem">Get a Free Quote</a>
-  </div>
-</nav>
-
-
-<!-- ═══════════════════════════════════════════════════
-     HERO
-═══════════════════════════════════════════════════ -->
-<section id="hero" aria-labelledby="hero-heading">
-  <div class="hero-media" aria-hidden="true">
-    <img src="assets/img/hero-studio.jpg" alt="" fetchpriority="high" />
-  </div>
-  <div class="hero-shade" aria-hidden="true"></div>
-  <div class="hero-grid" aria-hidden="true"></div>
-  <div class="hero-glow" aria-hidden="true"></div>
-
-  <div class="hero-inner">
-    <div class="hero-copy">
-      <span class="hero-badge hero-intro" style="--a:0.1s;">
-        <span class="pulse-dot" aria-hidden="true"></span>
-        Microsoft 365 Native · Virginia
-      </span>
-
-      <h1 id="hero-heading" class="hero-title">
-        <span class="line" style="--l:0;"><span>Purpose-Built Software.</span></span>
-        <span class="line" style="--l:1;"><span><em>One Price.</em></span></span>
-        <span class="line" style="--l:2;"><span>No Subscriptions.</span></span>
-      </h1>
-
-      <div class="rotator hero-intro" style="--a:0.75s;" aria-hidden="true">
-        <span>Built for</span>
-        <span class="rotator-window" data-rotator>
-          <span class="rotator-word">small businesses</span>
-          <span class="rotator-word">nonprofits</span>
-          <span class="rotator-word">government contractors</span>
-          <span class="rotator-word">professional services</span>
-          <span class="rotator-word">your Microsoft&nbsp;365 tenant</span>
-        </span>
-      </div>
-
-      <p class="hero-lead hero-intro" style="--a:0.9s;">
-        N-FINIT DEVELOPMENT builds AI-enhanced Microsoft Power Platform apps, LLM-powered agent applications, and MSAL-secured web solutions for small businesses, nonprofits, and government contractors&nbsp;— deployed inside your own Microsoft&nbsp;365 tenant.
-      </p>
-
-      <div class="hero-actions hero-intro" style="--a:1.05s;">
-        <a href="#services" class="btn-primary btn-lg" data-magnetic>See Our Services <span class="btn-arrow" aria-hidden="true">&rarr;</span></a>
-        <a href="products.html" class="btn-outline is-light btn-lg" data-magnetic>Browse Products</a>
-      </div>
-    </div>
-
-    <div class="orbit" data-orbit aria-hidden="true">
-      <div class="orbit-tilt">
-        <div class="orbit-path"></div>
-        <div class="orbit-ring">
-          <figure class="orbit-card"><img src="assets/img/svc-power-platform.jpg" alt="" draggable="false" /><figcaption>Power Platform</figcaption><span class="orbit-dim"></span></figure>
-          <figure class="orbit-card"><img src="templates/photographer/assets/hero_cinematic.png" alt="" draggable="false" /><figcaption>Photographer Site</figcaption><span class="orbit-dim"></span></figure>
-          <figure class="orbit-card"><img src="assets/img/svc-ai-delivery.jpg" alt="" draggable="false" /><figcaption>AI-Enhanced Delivery</figcaption><span class="orbit-dim"></span></figure>
-          <figure class="orbit-card"><img src="templates/landscaping/images/hero-landscape.jpg" alt="" draggable="false" /><figcaption>Landscaping Site</figcaption><span class="orbit-dim"></span></figure>
-          <figure class="orbit-card"><img src="assets/img/svc-secure-apps.jpg" alt="" draggable="false" /><figcaption>MSAL-Secured Web Apps</figcaption><span class="orbit-dim"></span></figure>
-          <figure class="orbit-card"><img src="templates/steakhouse/images/hero.png" alt="" draggable="false" /><figcaption>Steakhouse Site</figcaption><span class="orbit-dim"></span></figure>
-          <figure class="orbit-card"><img src="assets/img/svc-websites.jpg" alt="" draggable="false" /><figcaption>Website Development</figcaption><span class="orbit-dim"></span></figure>
-          <figure class="orbit-card"><img src="assets/img/serve-small-business.jpg" alt="" draggable="false" /><figcaption>Small Businesses</figcaption><span class="orbit-dim"></span></figure>
-        </div>
-      </div>
-      <div class="orbit-floor"></div>
-      <div class="orbit-hint">Drag to explore</div>
+<div class="camera" aria-hidden="true">
+  <div class="shot entry">
+    <div class="frame">
+      <img src="assets/lab/entry.jpg" fetchpriority="high" alt="">
+      <div class="motes"></div>
+      <img class="developer" src="assets/lab/developer.webp" fetchpriority="high" alt="">
     </div>
   </div>
-
-  <a href="#intro-video" class="scroll-cue" aria-label="Scroll to content">Scroll<i></i></a>
-</section>
-
-
-<!-- ═══════════════════════════════════════════════════
-     TRUST BAR
-═══════════════════════════════════════════════════ -->
-<section class="trust-bar" aria-label="Trust signals">
-  <div class="marquee">
-    <div class="marquee-track" style="--dur:46s;">
-      <div class="marquee-group">
-        <div class="trust-item"><span class="trust-icon" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg></span><span>Microsoft Power Platform</span></div>
-        <span class="trust-sep" aria-hidden="true"></span>
-        <div class="trust-item"><span class="trust-icon" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></span><span>MSAL / Entra ID Secured</span></div>
-        <span class="trust-sep" aria-hidden="true"></span>
-        <div class="trust-item"><span class="trust-icon" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></span><span>One-Time Pricing</span></div>
-        <span class="trust-sep" aria-hidden="true"></span>
-        <div class="trust-item"><span class="trust-icon" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></span><span>Tenant-Hosted Deployment</span></div>
-        <span class="trust-sep" aria-hidden="true"></span>
-        <div class="trust-item"><span class="trust-icon" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 2a4 4 0 0 1 4 4v1h1a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2h-1v3a4 4 0 0 1-8 0v-3H7a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h1V6a4 4 0 0 1 4-4z"/></svg></span><span>AI-Enhanced Delivery</span></div>
-        <span class="trust-sep" aria-hidden="true"></span>
-        <div class="trust-item"><span class="trust-icon" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span><span>Virginia-Based, Remote Delivery</span></div>
-        <span class="trust-sep" aria-hidden="true"></span>
-      </div>
-      <div class="marquee-group" aria-hidden="true">
-        <div class="trust-item"><span class="trust-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg></span><span>Microsoft Power Platform</span></div>
-        <span class="trust-sep"></span>
-        <div class="trust-item"><span class="trust-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></span><span>MSAL / Entra ID Secured</span></div>
-        <span class="trust-sep"></span>
-        <div class="trust-item"><span class="trust-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></span><span>One-Time Pricing</span></div>
-        <span class="trust-sep"></span>
-        <div class="trust-item"><span class="trust-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></span><span>Tenant-Hosted Deployment</span></div>
-        <span class="trust-sep"></span>
-        <div class="trust-item"><span class="trust-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 2a4 4 0 0 1 4 4v1h1a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2h-1v3a4 4 0 0 1-8 0v-3H7a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h1V6a4 4 0 0 1 4-4z"/></svg></span><span>AI-Enhanced Delivery</span></div>
-        <span class="trust-sep"></span>
-        <div class="trust-item"><span class="trust-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span><span>Virginia-Based, Remote Delivery</span></div>
-        <span class="trust-sep"></span>
-      </div>
+  <div class="shot threshold"><div class="frame"><img src="assets/lab/inside.jpg" alt=""></div></div>
+  <div class="shot coding">
+    <div class="frame">
+      <img src="assets/lab/code.jpg" alt="">
+      <canvas id="editor" width="520" height="350"></canvas>
     </div>
   </div>
-</section>
-
-
-<!-- ═══════════════════════════════════════════════════
-     COMPANY INTRO VIDEO
-═══════════════════════════════════════════════════ -->
-<section id="intro-video" class="section" aria-labelledby="intro-video-heading">
-  <div class="wrap center">
-    <span class="section-label fade-up">About Us</span>
-    <h2 id="intro-video-heading" class="section-title" data-split>Meet <em>N-FINIT</em> DEVELOPMENT</h2>
-    <p class="lead fade-up d2" style="margin-top:1.1rem;">
-      See how N-FINIT DEVELOPMENT delivers AI-enhanced, tenant-hosted software built for organizations like yours.
-    </p>
-
-    <div class="device-stage">
-      <div class="device-glow" aria-hidden="true"></div>
-      <div class="device" data-device>
-        <div class="device-bar" aria-hidden="true"><i></i><i></i><i></i><span>nfinitdevelopment.com</span></div>
-        <video
-          class="intro-video"
-          src="N-Finit%20Development%20LLC%20vid.mp4"
-          controls
-          preload="metadata"
-          playsinline
-          aria-label="N-FINIT DEVELOPMENT company overview video">
-        </video>
-      </div>
+  <div class="shot robotics">
+    <div class="frame">
+      <video id="hand" poster="assets/lab/robot.jpg" muted playsinline loop preload="none" src="assets/lab/robot.mp4" tabindex="-1"></video>
     </div>
   </div>
-</section>
-
-
-<!-- ═══════════════════════════════════════════════════
-     SERVICES
-═══════════════════════════════════════════════════ -->
-<section id="services" class="section" aria-labelledby="services-heading">
-  <div class="wrap">
-
-    <div class="sec-head sec-head--split">
-      <div>
-        <span class="section-label fade-up">What We Build</span>
-        <h2 id="services-heading" class="section-title" data-split>AI-Enhanced Software That Lives in Your <em>Ecosystem</em></h2>
-      </div>
-      <p class="lead fade-up d2">
-        Every solution deploys inside your Microsoft&nbsp;365 tenant — with AI-integrated workflows, intelligent automation, and LLM-powered agents where they add real value. Your data never touches our servers.
-      </p>
-    </div>
-
-    <div class="svc-grid">
-
-      <!-- Card A: Power Platform -->
-      <div class="fade-up">
-        <article class="svc-card" data-tilt="3.5">
-          <div class="svc-media">
-            <img src="assets/img/svc-power-platform.jpg" alt="Business professional building a workflow app on a tablet" loading="lazy" decoding="async" />
-            <span class="svc-num" aria-hidden="true">01</span>
-          </div>
-          <div class="svc-body">
-            <div class="svc-icon" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
-            </div>
-            <h3 class="card-title">Power Platform Applications</h3>
-            <p class="card-text">
-              Power Apps (Canvas &amp; Model-Driven), Power Automate workflows, Power BI dashboards, Dataverse &amp; SharePoint integration — enhanced with AI Builder and Copilot-connected automation. Built inside your Microsoft&nbsp;365 environment. <strong>No new software to install.</strong>
-            </p>
-            <div class="svc-spacer"></div>
-            <div class="tags">
-              <span class="tag-pill">Power Apps</span>
-              <span class="tag-pill">Power Automate</span>
-              <span class="tag-pill">AI Builder</span>
-              <span class="tag-pill">Power BI</span>
-              <span class="tag-pill">Dataverse</span>
-              <span class="tag-pill">SharePoint</span>
-            </div>
-          </div>
-        </article>
-      </div>
-
-      <!-- Card B: MSAL Web Apps -->
-      <div class="fade-up d2">
-        <article class="svc-card" data-tilt="3.5">
-          <div class="svc-media">
-            <img src="assets/img/svc-secure-apps.jpg" alt="Developer working on a secure sign-in application" loading="lazy" decoding="async" />
-            <span class="svc-num" aria-hidden="true">02</span>
-          </div>
-          <div class="svc-body">
-            <div class="svc-icon" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
-            </div>
-            <h3 class="card-title">MSAL-Secured Web Apps</h3>
-            <p class="card-text">
-              Custom HTML/CSS/JavaScript apps secured with Microsoft Authentication Library — including LLM-powered agent interfaces connected to your business data. Deployed as SharePoint-hosted pages or Azure Static Web Apps inside your tenant. <strong>Only your team can access them.</strong>
-            </p>
-            <div class="svc-spacer"></div>
-            <div class="tags">
-              <span class="tag-pill">MSAL</span>
-              <span class="tag-pill">Entra ID</span>
-              <span class="tag-pill">LLM Agents</span>
-              <span class="tag-pill">Azure Static Web Apps</span>
-              <span class="tag-pill">SharePoint</span>
-            </div>
-          </div>
-        </article>
-      </div>
-
-      <!-- Card C: Website Development -->
-      <div class="fade-up">
-        <article class="svc-card" data-tilt="3.5">
-          <div class="svc-media">
-            <img src="assets/img/svc-websites.jpg" alt="Responsive business website shown on a laptop and phone" loading="lazy" decoding="async" />
-            <span class="svc-num" aria-hidden="true">03</span>
-          </div>
-          <div class="svc-body">
-            <div class="svc-icon" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
-            </div>
-            <h3 class="card-title">Website Development</h3>
-            <p class="card-text">
-              Custom brochure sites, business websites, and government-oriented web portals. Static or CMS-powered, GitHub-hosted or self-hosted. Built with clean code, fast load times, and WCAG accessibility compliance. <strong>Developer-grade quality. Lean overhead pricing.</strong>
-            </p>
-            <div class="svc-spacer"></div>
-            <div class="tags">
-              <span class="tag-pill">Static Sites</span>
-              <span class="tag-pill">GitHub Pages</span>
-              <span class="tag-pill">WCAG</span>
-              <span class="tag-pill">SEO</span>
-            </div>
-          </div>
-        </article>
-      </div>
-
-      <!-- Card D: AI-Enhanced Solution Delivery -->
-      <div class="fade-up d2">
-        <article class="svc-card" data-tilt="3.5">
-          <div class="svc-media">
-            <img src="assets/img/svc-ai-delivery.jpg" alt="Analyst reviewing an AI assistant alongside structured document data" loading="lazy" decoding="async" />
-            <span class="svc-num" aria-hidden="true">04</span>
-          </div>
-          <div class="svc-body">
-            <div class="svc-icon" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M12 2a4 4 0 0 1 4 4v1h1a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2h-1v3a4 4 0 0 1-8 0v-3H7a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h1V6a4 4 0 0 1 4-4z"/></svg>
-            </div>
-            <h3 class="card-title">AI-Enhanced Solution Delivery</h3>
-            <p class="card-text">
-              We embed AI into your Microsoft&nbsp;365 solutions — not as a bolt-on, but as part of how your apps work. Every implementation stays inside your tenant with the security and control your organization requires.
-            </p>
-            <ul class="svc-list">
-              <li><strong>AI-Integrated Workflows</strong> — Intelligent intake, routing, and decision automation with Power Automate and AI Builder</li>
-              <li><strong>AI Agent Applications</strong> — Custom MSAL-secured apps with LLM-powered assistants tailored to your processes</li>
-              <li><strong>Automation-Driven Accuracy</strong> — Document parsing, validation, and structured data extraction that reduces manual errors</li>
-            </ul>
-            <div class="svc-spacer"></div>
-            <div class="tags">
-              <span class="tag-pill">Azure OpenAI</span>
-              <span class="tag-pill">Copilot Studio</span>
-              <span class="tag-pill">Semantic Kernel</span>
-              <span class="tag-pill">RAG Pipelines</span>
-              <span class="tag-pill">LangChain</span>
-            </div>
-          </div>
-        </article>
-      </div>
-
+  <div class="shot virtual">
+    <div class="frame">
+      <img src="assets/lab/vr.jpg" alt="" decoding="async">
+      <canvas id="space" width="450" height="510"></canvas>
     </div>
   </div>
-
-  <!-- Use-case word carousel -->
-  <div class="word-marquee fade-up">
-    <div class="marquee">
-      <div class="marquee-track reverse" style="--dur:52s;">
-        <div class="marquee-group">
-          <span class="big-word">Employee Portals</span>
-          <svg class="big-star" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg>
-          <span class="big-word outline">AI-Assisted Intake</span>
-          <svg class="big-star" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg>
-          <span class="big-word">Project Dashboards</span>
-          <svg class="big-star" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg>
-          <span class="big-word outline">Smart Routing</span>
-          <svg class="big-star" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg>
-          <span class="big-word">Document Processing</span>
-          <svg class="big-star" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg>
-          <span class="big-word outline">Approval Workflows</span>
-          <svg class="big-star" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg>
-          <span class="big-word">BI Reporting</span>
-          <svg class="big-star" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg>
-        </div>
-        <div class="marquee-group" aria-hidden="true">
-          <span class="big-word">Employee Portals</span>
-          <svg class="big-star" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg>
-          <span class="big-word outline">AI-Assisted Intake</span>
-          <svg class="big-star" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg>
-          <span class="big-word">Project Dashboards</span>
-          <svg class="big-star" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg>
-          <span class="big-word outline">Smart Routing</span>
-          <svg class="big-star" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg>
-          <span class="big-word">Document Processing</span>
-          <svg class="big-star" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg>
-          <span class="big-word outline">Approval Workflows</span>
-          <svg class="big-star" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg>
-          <span class="big-word">BI Reporting</span>
-          <svg class="big-star" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg>
-        </div>
-      </div>
+  <div class="shot neural">
+    <div class="frame">
+      <img src="assets/lab/ai.jpg" alt="" decoding="async">
+      <canvas id="network" width="450" height="510"></canvas>
     </div>
   </div>
-</section>
-
-
-<!-- ═══════════════════════════════════════════════════
-     TECHNOLOGY STACK
-═══════════════════════════════════════════════════ -->
-<section id="tech-stack" class="section on-dark" aria-labelledby="tech-stack-heading">
-  <div class="wrap">
-
-    <div class="sec-head center">
-      <span class="section-label fade-up">How We Build</span>
-      <h2 id="tech-stack-heading" class="section-title" data-split>Technology <em>Stack</em></h2>
-      <p class="lead fade-up d2">
-        N-FINIT DEVELOPMENT combines Microsoft-native platforms with modern AI frameworks and proven integration patterns — all deployed inside your tenant.
-      </p>
-    </div>
-
-    <div class="stack-grid">
-
-      <div class="stack-group fade-up" data-spotlight>
-        <div class="stack-head">
-          <span class="stack-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#9fbbe3" stroke-width="1.8"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg></span>
-          <span class="stack-idx" aria-hidden="true">01</span>
-        </div>
-        <h3>Microsoft Platform</h3>
-        <p>The foundation every solution is built on — native to your Microsoft&nbsp;365 environment.</p>
-        <div class="stack-tags">
-          <span class="tag-pill">Power Apps</span>
-          <span class="tag-pill">Power Automate</span>
-          <span class="tag-pill">Power BI</span>
-          <span class="tag-pill">Dataverse</span>
-          <span class="tag-pill">SharePoint</span>
-          <span class="tag-pill">Microsoft Graph</span>
-          <span class="tag-pill">Azure Static Web Apps</span>
-        </div>
-      </div>
-
-      <div class="stack-group fade-up d2" data-spotlight>
-        <div class="stack-head">
-          <span class="stack-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#9fbbe3" stroke-width="1.8"><path d="M12 3l1.9 4.6L18.5 9.5l-4.6 1.9L12 16l-1.9-4.6L5.5 9.5l4.6-1.9z"/><path d="M19 15l.9 2.1 2.1.9-2.1.9L19 21l-.9-2.1-2.1-.9 2.1-.9z"/></svg></span>
-          <span class="stack-idx" aria-hidden="true">02</span>
-        </div>
-        <h3>AI Frameworks &amp; Agents</h3>
-        <p>LLM-powered capabilities integrated responsibly — with your data staying in your control.</p>
-        <div class="stack-tags">
-          <span class="tag-pill">Azure OpenAI</span>
-          <span class="tag-pill">Copilot Studio</span>
-          <span class="tag-pill">AI Builder</span>
-          <span class="tag-pill">Semantic Kernel</span>
-          <span class="tag-pill">LangChain</span>
-          <span class="tag-pill">LLM Agents</span>
-          <span class="tag-pill">RAG Pipelines</span>
-          <span class="tag-pill">Prompt Engineering</span>
-        </div>
-      </div>
-
-      <div class="stack-group fade-up d4" data-spotlight>
-        <div class="stack-head">
-          <span class="stack-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#9fbbe3" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg></span>
-          <span class="stack-idx" aria-hidden="true">03</span>
-        </div>
-        <h3>Integration &amp; Security Patterns</h3>
-        <p>Enterprise-grade authentication, data access, and workflow connectivity built in from day one.</p>
-        <div class="stack-tags">
-          <span class="tag-pill">MSAL / Entra ID</span>
-          <span class="tag-pill">SharePoint Lists</span>
-          <span class="tag-pill">REST APIs</span>
-          <span class="tag-pill">Webhooks</span>
-          <span class="tag-pill">Event-Driven Flows</span>
-          <span class="tag-pill">OAuth 2.0</span>
-          <span class="tag-pill">Tenant Isolation</span>
-        </div>
-      </div>
-
+  <div class="shot studio">
+    <div class="frame">
+      <img src="assets/lab/inside.jpg" alt="">
+      <div class="viewfinder"><span>REC</span></div>
     </div>
   </div>
-</section>
-
-
-<!-- ═══════════════════════════════════════════════════
-     PORTFOLIO / LIVE DEMOS
-═══════════════════════════════════════════════════ -->
-<section id="portfolio" class="section" aria-labelledby="portfolio-heading">
-  <div class="wrap">
-
-    <div class="sec-head sec-head--split">
-      <div>
-        <span class="section-label fade-up">Live Demos</span>
-        <h2 id="portfolio-heading" class="section-title" data-split>See What We&rsquo;ve <em>Built</em></h2>
-      </div>
-      <p class="lead fade-up d2">
-        Real apps built and deployed inside Microsoft&nbsp;365 environments. Watch the demos below.
-      </p>
-    </div>
-
-    <div class="demo-grid">
-
-      <!-- Jeopardy Employee Engagement App -->
-      <div class="rise-3d">
-        <article class="demo-card">
-          <div class="demo-media">
-            <video src="DemoJeopardyApp.mp4" controls preload="metadata" playsinline aria-label="Demo: Jeopardy Employee Engagement App"></video>
-          </div>
-          <div class="demo-body">
-            <div class="demo-head">
-              <div class="mini-icon" aria-hidden="true">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
-              </div>
-              <h3>Jeopardy Employee Engagement App</h3>
-            </div>
-            <p class="card-text">
-              A custom web application that brings real-time, interactive Jeopardy-style gameplay to employee engagement events. Features a live real-time database so every buzz-in and score update is instantly synced across all players.
-            </p>
-            <div class="tags">
-              <span class="tag-pill">Web App</span>
-              <span class="tag-pill">Real-Time Database</span>
-              <span class="tag-pill">Employee Engagement</span>
-            </div>
-          </div>
-        </article>
-      </div>
-
-      <!-- Map Plot App -->
-      <div class="rise-3d d2">
-        <article class="demo-card">
-          <div class="demo-media">
-            <video src="DemoMapPlotApp.mp4" controls preload="metadata" playsinline aria-label="Demo: Map Plot App"></video>
-          </div>
-          <div class="demo-body">
-            <div class="demo-head">
-              <div class="mini-icon" aria-hidden="true">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"/><line x1="9" y1="3" x2="9" y2="18"/><line x1="15" y1="6" x2="15" y2="21"/></svg>
-              </div>
-              <h3>Map Plot App</h3>
-            </div>
-            <p class="card-text">
-              A custom web application for fun, interactive employee engagement activities like ice breakers. Participants plot their locations on a live map in real-time, with a shared database keeping everyone in sync instantly.
-            </p>
-            <div class="tags">
-              <span class="tag-pill">Web App</span>
-              <span class="tag-pill">Real-Time Database</span>
-              <span class="tag-pill">Employee Engagement</span>
-            </div>
-          </div>
-        </article>
-      </div>
-
-      <!-- Service Request App -->
-      <div class="rise-3d">
-        <article class="demo-card">
-          <div class="demo-media">
-            <video src="DemoServiceRequestApp.mp4" controls preload="metadata" playsinline aria-label="Demo: Service Request App"></video>
-          </div>
-          <div class="demo-body">
-            <div class="demo-head">
-              <div class="mini-icon" aria-hidden="true">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
-              </div>
-              <h3>Service Request App</h3>
-            </div>
-            <p class="card-text">
-              Available as both a web application and a Power App. Secured with MSAL / Entra ID authentication and powered by a SharePoint List data source &mdash; giving your team a clean, structured way to submit, route, and track service requests without a single email chain.
-            </p>
-            <div class="tags">
-              <span class="tag-pill">Web App</span>
-              <span class="tag-pill">Power Apps</span>
-              <span class="tag-pill">MSAL</span>
-              <span class="tag-pill">SharePoint List</span>
-            </div>
-          </div>
-        </article>
-      </div>
-
-      <!-- Taekwondo Student Management App -->
-      <div class="rise-3d d2">
-        <article class="demo-card">
-          <div class="demo-media">
-            <video src="DemoTaekwondoStudentManagementApp.mp4" controls preload="metadata" playsinline aria-label="Demo: Taekwondo Student Management App"></video>
-          </div>
-          <div class="demo-body">
-            <div class="demo-head">
-              <div class="mini-icon" aria-hidden="true">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-              </div>
-              <h3>Taekwondo Student Management App</h3>
-            </div>
-            <p class="card-text">
-              A purpose-built web application for martial arts schools to manage student records, belt ranks, and attendance. Streamlines class administration so instructors can focus on teaching, not paperwork.
-            </p>
-            <div class="tags">
-              <span class="tag-pill">Web App</span>
-              <span class="tag-pill">Student Management</span>
-              <span class="tag-pill">Small Business</span>
-            </div>
-          </div>
-        </article>
-      </div>
-
-    </div>
-
-    <div class="cta-line fade-up">
-      <p>Ready to build something like this for your organization?</p>
-      <a href="#contact" class="btn-primary btn-lg" data-magnetic>Start a Free Discovery Call <span class="btn-arrow" aria-hidden="true">&rarr;</span></a>
-    </div>
-
-  </div>
-</section>
-
-
-<!-- ═══════════════════════════════════════════════════
-     PRODUCTS CTA
-═══════════════════════════════════════════════════ -->
-<section id="products" class="section" aria-labelledby="products-heading">
-  <div class="wrap">
-
-    <div class="sec-head center">
-      <span class="section-label fade-up">Ready-Made Software</span>
-      <h2 id="products-heading" class="section-title" data-split>Apps &amp; Website <em>Templates</em></h2>
-      <p class="lead fade-up d2">
-        Applications and branded website templates are listed separately. Browse the catalog that fits what you need.
-      </p>
-    </div>
-
-    <div class="catalog-split">
-
-      <div class="fade-up">
-        <div class="catalog-panel">
-          <p class="panel-label"><span>Apps &amp; SaaS</span><span>04</span></p>
-          <div class="app-chips">
-
-            <a href="products.html#apps" class="app-chip">
-              <img src="CloudLiteIcon.png" alt="" aria-hidden="true" />
-              <div>
-                <div class="chip-name">CloudLite</div>
-                <div class="chip-price">$30.00</div>
-                <div class="chip-note">Windows only</div>
-              </div>
-              <svg class="chip-go" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-            </a>
-
-            <a href="products.html#apps" class="app-chip">
-              <img src="EmployeeJeopardy.png" alt="" aria-hidden="true" />
-              <div>
-                <div class="chip-name">Jeopardy App</div>
-                <div class="chip-price">Request Quote</div>
-              </div>
-              <svg class="chip-go" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-            </a>
-
-            <a href="products.html#apps" class="app-chip">
-              <span class="chip-ico" style="background:linear-gradient(135deg,#2a3566,#4b5a9c);" aria-hidden="true">
-                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.92)" stroke-width="1.6"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
-              </span>
-              <div>
-                <div class="chip-name">Service Request App</div>
-                <div class="chip-price">$299</div>
-              </div>
-              <svg class="chip-go" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-            </a>
-
-            <a href="products.html#apps" class="app-chip">
-              <span class="chip-ico" style="background:linear-gradient(135deg,#5a2d1c,#9a5233);" aria-hidden="true">
-                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.92)" stroke-width="1.6"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>
-              </span>
-              <div>
-                <div class="chip-name">Taekwondo Mgmt App</div>
-                <div class="chip-price">$199</div>
-              </div>
-              <svg class="chip-go" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-            </a>
-
-          </div>
-        </div>
-      </div>
-
-      <div class="fade-up d2">
-        <div class="catalog-panel">
-          <p class="panel-label"><span>Website Templates</span><span>03</span></p>
-          <div class="template-fan">
-            <a href="products.html#websites" class="fan-card">
-              <img src="templates/photographer/assets/hero_cinematic.png" alt="Photographer website template preview" loading="lazy" decoding="async" />
-              <span class="fan-meta"><b>Photographer Site</b><small>Request Quote</small></span>
-            </a>
-            <a href="products.html#websites" class="fan-card">
-              <img src="templates/landscaping/images/hero-landscape.jpg" alt="Landscaping website template preview" loading="lazy" decoding="async" />
-              <span class="fan-meta"><b>Landscaping Site</b><small>Request Quote</small></span>
-            </a>
-            <a href="products.html#websites" class="fan-card">
-              <img src="templates/steakhouse/images/hero.png" alt="Steakhouse website template preview" loading="lazy" decoding="async" />
-              <span class="fan-meta"><b>Steakhouse Site</b><small>Request Quote</small></span>
-            </a>
-          </div>
-        </div>
-      </div>
-
-    </div>
-
-    <div class="catalog-cta fade-up">
-      <a href="products.html#apps" class="btn-primary btn-lg" data-magnetic>Browse Apps <span class="btn-arrow" aria-hidden="true">&rarr;</span></a>
-      <a href="products.html#websites" class="btn-primary btn-lg" data-magnetic>Browse Websites <span class="btn-arrow" aria-hidden="true">&rarr;</span></a>
-    </div>
-
-  </div>
-</section>
-
-
-<!-- ═══════════════════════════════════════════════════
-     WHY N-FINIT DEVELOPMENT
-═══════════════════════════════════════════════════ -->
-<section id="why-n-finit" class="section" aria-labelledby="why-heading">
-  <div class="wrap">
-    <div class="why-layout">
-
-      <div class="why-aside">
-        <span class="section-label fade-up">Our Advantages</span>
-        <h2 id="why-heading" class="section-title" data-split>Why Organizations Choose <em>N-FINIT</em> DEVELOPMENT</h2>
-        <div class="stat-tiles" aria-hidden="true">
-          <div class="stat fade-up d2"><b><span data-count="60">60</span>–<span data-count="80">80</span>%</b><span>saved over 5 years vs. subscription tools</span></div>
-          <div class="stat fade-up d3"><b><span data-count="2">2</span>–<span data-count="8">8</span> wks</b><span>typical project delivery</span></div>
-        </div>
-      </div>
-
-      <div class="why-list">
-        <div class="why-row">
-          <div class="why-icon" aria-hidden="true">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg>
-          </div>
-          <div>
-            <div class="why-idx" aria-hidden="true">01</div>
-            <h3>One-Time Price</h3>
-            <p>No per-seat SaaS fees. Pay once, own it forever. Over 5 years, save <strong>60–80%</strong> vs. comparable subscription tools.</p>
-          </div>
-        </div>
-
-        <div class="why-row">
-          <div class="why-icon" aria-hidden="true">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
-          </div>
-          <div>
-            <div class="why-idx" aria-hidden="true">02</div>
-            <h3>Your Data Stays in Your Tenant</h3>
-            <p>We never store client data on N-FINIT DEVELOPMENT infrastructure. Your Microsoft&nbsp;365 tenant, your data, your control.</p>
-          </div>
-        </div>
-
-        <div class="why-row">
-          <div class="why-icon" aria-hidden="true">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-          </div>
-          <div>
-            <div class="why-idx" aria-hidden="true">03</div>
-            <h3>Direct Access to Your Developer</h3>
-            <p>No account managers. No offshore hand-offs. You work directly with the person building your solution.</p>
-          </div>
-        </div>
-
-        <div class="why-row">
-          <div class="why-icon" aria-hidden="true">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
-          </div>
-          <div>
-            <div class="why-idx" aria-hidden="true">04</div>
-            <h3>Fast, Lean Delivery</h3>
-            <p>Most projects delivered in <strong>2–8 weeks</strong>. No enterprise overhead. Just clean, working software.</p>
-          </div>
-        </div>
-
-        <div class="why-row">
-          <div class="why-icon" aria-hidden="true">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/><line x1="20" y1="9" x2="23" y2="9"/><line x1="20" y1="14" x2="23" y2="14"/><line x1="1" y1="9" x2="4" y2="9"/><line x1="1" y1="14" x2="4" y2="14"/></svg>
-          </div>
-          <div>
-            <div class="why-idx" aria-hidden="true">05</div>
-            <h3>AI Where It Earns Its Keep</h3>
-            <p>We apply AI to accelerate delivery and improve accuracy — integrated workflows, custom agent apps, and intelligent automation — without compromising tenant security or data ownership.</p>
-          </div>
-        </div>
-      </div>
-
+  <div class="shot printing">
+    <div class="frame">
+      <img src="assets/lab/print.webp" alt="" decoding="async">
+      <div class="carriage"><img src="assets/lab/carriage.webp" alt=""></div>
     </div>
   </div>
-</section>
+  <div class="shade"></div>
+</div>
 
-
-<!-- ═══════════════════════════════════════════════════
-     HOW IT WORKS
-═══════════════════════════════════════════════════ -->
-<section id="how-it-works" class="section on-dark" aria-labelledby="process-heading">
-  <div class="wrap">
-
-    <div class="sec-head center">
-      <span class="section-label fade-up">Our Process</span>
-      <h2 id="process-heading" class="section-title" data-split>From Discovery to Delivery in <em>7 Simple Steps</em></h2>
-    </div>
-
-    <ol class="steps fade-up" data-steps aria-label="Process steps">
-      <li class="steps-rail" aria-hidden="true"><span class="steps-fill"></span></li>
-
-      <li class="step">
-        <div class="step-num">1</div>
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="1.6" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-        <div class="step-title">Discovery</div>
-        <div class="step-desc">Free 30-min call to scope your needs</div>
-      </li>
-
-      <li class="step">
-        <div class="step-num">2</div>
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="1.6" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
-        <div class="step-title">Design</div>
-        <div class="step-desc">Wireframes &amp; fixed-price proposal</div>
-      </li>
-
-      <li class="step">
-        <div class="step-num">3</div>
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="1.6" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
-        <div class="step-title">Build</div>
-        <div class="step-desc">Development with regular check-ins</div>
-      </li>
-
-      <li class="step">
-        <div class="step-num">4</div>
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="1.6" aria-hidden="true"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
-        <div class="step-title">Test</div>
-        <div class="step-desc">UAT with your team in staging</div>
-      </li>
-
-      <li class="step">
-        <div class="step-num">5</div>
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="1.6" aria-hidden="true"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
-        <div class="step-title">Deploy</div>
-        <div class="step-desc">Live release to your tenant</div>
-      </li>
-
-      <li class="step">
-        <div class="step-num">6</div>
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="1.6" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-        <div class="step-title">Train</div>
-        <div class="step-desc">Live training for your users</div>
-      </li>
-
-      <li class="step is-last">
-        <div class="step-num">7</div>
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="1.6" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-        <div class="step-title">Handoff</div>
-        <div class="step-desc">Docs, source files, full ownership</div>
-      </li>
-    </ol>
-
-  </div>
-</section>
-
-
-<!-- ═══════════════════════════════════════════════════
-     WHO WE SERVE
-═══════════════════════════════════════════════════ -->
-<section id="about" class="section" aria-labelledby="serve-heading">
-  <div class="wrap">
-
-    <div class="sec-head center">
-      <span class="section-label fade-up">Our Clients</span>
-      <h2 id="serve-heading" class="section-title" data-split>Built for Organizations <em>Like Yours</em></h2>
-    </div>
-
-    <div class="coverflow fade-up d2" data-coverflow tabindex="0" role="region" aria-roledescription="carousel" aria-label="Organizations we serve">
-      <div class="cf-stage">
-
-        <article class="cf-card" aria-roledescription="slide" aria-label="1 of 4">
-          <img src="assets/img/serve-small-business.jpg" alt="Small business team collaborating around a laptop" loading="lazy" decoding="async" draggable="false" />
-          <div class="cf-body">
-            <div class="cf-index" aria-hidden="true">01</div>
-            <h3>Small Businesses</h3>
-            <p>10–200 employees using Microsoft 365 who need custom workflows and tools without enterprise price tags.</p>
-          </div>
-        </article>
-
-        <article class="cf-card" aria-roledescription="slide" aria-label="2 of 4">
-          <img src="assets/img/serve-nonprofit.jpg" alt="Nonprofit staff organizing donations while reviewing a tablet" loading="lazy" decoding="async" draggable="false" />
-          <div class="cf-body">
-            <div class="cf-index" aria-hidden="true">02</div>
-            <h3>Nonprofits</h3>
-            <p>Limited IT budgets with big operational needs. We help nonprofits automate manual processes and maximize their M365 investment.</p>
-          </div>
-        </article>
-
-        <article class="cf-card" aria-roledescription="slide" aria-label="3 of 4">
-          <img src="assets/img/serve-government.jpg" alt="Government contractor professionals in a secure office corridor" loading="lazy" decoding="async" draggable="false" />
-          <div class="cf-body">
-            <div class="cf-index" aria-hidden="true">03</div>
-            <h3>Government Contractors</h3>
-            <p>Secure, compliant, tenant-hosted tooling for organizations operating under strict data governance requirements.</p>
-          </div>
-        </article>
-
-        <article class="cf-card" aria-roledescription="slide" aria-label="4 of 4">
-          <img src="assets/img/serve-professional.jpg" alt="Professional services advisor meeting with a client" loading="lazy" decoding="async" draggable="false" />
-          <div class="cf-body">
-            <div class="cf-index" aria-hidden="true">04</div>
-            <h3>Professional Services</h3>
-            <p>Law, accounting, and consulting firms who need purpose-built tools that match their exact workflows — not the other way around.</p>
-          </div>
-        </article>
-
-      </div>
-
-      <div class="cf-controls">
-        <button type="button" class="cf-btn cf-prev" aria-label="Previous">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
-        </button>
-        <div class="cf-dots">
-          <button type="button" class="cf-dot" aria-label="Show Small Businesses"></button>
-          <button type="button" class="cf-dot" aria-label="Show Nonprofits"></button>
-          <button type="button" class="cf-dot" aria-label="Show Government Contractors"></button>
-          <button type="button" class="cf-dot" aria-label="Show Professional Services"></button>
-        </div>
-        <button type="button" class="cf-btn cf-next" aria-label="Next">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
-        </button>
+<main>
+  <section class="station" id="hero" aria-labelledby="hero-heading">
+    <div class="copy">
+      <div class="kicker"><span class="beacon"></span> Software development studio</div>
+      <h1 id="hero-heading">Welcome to<br>the <em>Lab.</em></h1>
+      <p>We build custom software, AI agents, and web apps tailored to the way you work.</p>
+      <div class="actions">
+        <a class="go" href="#services">Enter the Lab <svg aria-hidden="true"><use href="#i-down"/></svg></a>
+        <button class="watch" data-open="intro-video"><span><svg aria-hidden="true"><use href="#i-play"/></svg></span>Watch intro</button>
       </div>
     </div>
+  </section>
 
-  </div>
-</section>
-
-
-<!-- ═══════════════════════════════════════════════════
-     CONTACT / QUOTE
-═══════════════════════════════════════════════════ -->
-<section id="contact" class="section on-dark" aria-labelledby="contact-heading">
-  <div class="wrap">
-    <div class="contact-grid">
-
-      <div class="contact-visual fade-up">
-        <div class="contact-visual-media" data-parallax="0.08" aria-hidden="true">
-          <img src="assets/img/contact-discovery.jpg" alt="" loading="lazy" decoding="async" />
-        </div>
-        <div class="contact-copy">
-          <h2 id="contact-heading">Ready to Build Something That Actually Fits?</h2>
-          <p>Start with a free 30-minute discovery call. No commitment, no pressure.</p>
-          <span class="loc-chip">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-            Based in Virginia · Remote delivery nationwide
-          </span>
-        </div>
+  <section class="station" id="services" aria-labelledby="services-heading">
+    <div class="copy">
+      <div class="kicker"><svg aria-hidden="true"><use href="#i-code"/></svg> Coding workspace</div>
+      <h2 id="services-heading">Our services<em>.</em></h2>
+      <p>From a single workflow to an entire web app, we build around the tools you already use.</p>
+      <div class="options">
+        <button data-open="service-0"><small>01</small>Power Platform applications<svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+        <button data-open="service-1"><small>02</small>Secure web apps<svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+        <button data-open="service-2"><small>03</small>Website development<svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+        <button data-open="service-3"><small>04</small>AI agents &amp; automation<svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
       </div>
+      <button class="inline" data-open="tech-stack">Technology stack <svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+    </div>
+  </section>
 
-      <div class="form-card fade-up d2">
+  <section class="station" id="portfolio" aria-labelledby="portfolio-heading">
+    <div class="copy">
+      <div class="kicker"><svg aria-hidden="true"><use href="#i-robot"/></svg> Robotics workspace</div>
+      <h2 id="portfolio-heading">Portfolio<em>.</em></h2>
+      <p>Watch our apps in action, from live team games to a secure service request system.</p>
+      <div class="options demos">
+        <button data-open="demo-0"><svg aria-hidden="true"><use href="#i-play"/></svg>Jeopardy employee engagement<svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+        <button data-open="demo-1"><svg aria-hidden="true"><use href="#i-play"/></svg>Map Plot<svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+        <button data-open="demo-2"><svg aria-hidden="true"><use href="#i-play"/></svg>Service request app<svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+        <button data-open="demo-3"><svg aria-hidden="true"><use href="#i-play"/></svg>Taekwondo student management<svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+      </div>
+      <a class="inline" href="products.html" id="products">Browse products <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+  </section>
+
+  <section class="station" id="about" aria-labelledby="about-heading">
+    <div class="copy">
+      <div class="kicker"><svg aria-hidden="true"><use href="#i-vr"/></svg> VR workspace</div>
+      <h2 id="about-heading">About <em>N-Finit.</em></h2>
+      <p>We’re an independent software studio in Virginia. You work directly with the developer who designs, builds, and delivers your software.</p>
+      <p>We help small businesses, nonprofits, government contractors, and professional teams make better use of Microsoft 365.</p>
+      <div class="actions">
+        <button class="go" data-open="clients">Who we serve <svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+        <button class="watch" data-open="intro-video"><span><svg aria-hidden="true"><use href="#i-play"/></svg></span>Watch intro</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="station" id="why-n-finit" aria-labelledby="why-n-finit-heading">
+    <div class="copy">
+      <div class="kicker"><svg aria-hidden="true"><use href="#i-ai"/></svg> AI workspace</div>
+      <h2 id="why-n-finit-heading">Why <em>N-Finit?</em></h2>
+      <p>One price. No per-seat subscription from us. You own the code, and your data stays in your Microsoft 365 environment.</p>
+      <p>We put AI to work on specific tasks, like reading documents, routing requests, and catching errors.</p>
+      <div class="facts"><div><strong>2–8</strong>weeks to delivery, typically</div><div><strong>1:1</strong>developer access</div></div>
+      <button class="inline" data-open="how-it-works">Our seven-step process <svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+    </div>
+  </section>
+
+  <section class="station" id="youtube" aria-labelledby="youtube-heading">
+    <div class="copy">
+      <div class="kicker"><svg aria-hidden="true"><use href="#i-youtube"/></svg> On YouTube</div>
+      <h2 id="youtube-heading">N-Finit <em>Dev Lab.</em></h2>
+      <div class="episodes">
+        <a href="https://www.youtube.com/watch?v=d0yfzscUWhM" aria-haspopup="dialog">
+          <span><img src="https://i.ytimg.com/vi/d0yfzscUWhM/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""><small>10:12</small></span>
+          <strong>CloudLite Is Now for Sale</strong>
+          <svg aria-hidden="true"><use href="#i-play"/></svg>
+        </a>
+        <a href="https://www.youtube.com/watch?v=VCKg4DXU0Yo" aria-haspopup="dialog">
+          <span><img src="https://i.ytimg.com/vi/VCKg4DXU0Yo/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""><small>8:16</small></span>
+          <strong>Cloud: The AI Agentic IDE That Runs Locally</strong>
+          <svg aria-hidden="true"><use href="#i-play"/></svg>
+        </a>
+        <a href="https://www.youtube.com/watch?v=sX8VS_muEFY" aria-haspopup="dialog">
+          <span><img src="https://i.ytimg.com/vi/sX8VS_muEFY/mqdefault.jpg" width="320" height="180" loading="lazy" alt=""><small>12:39</small></span>
+          <strong>Fun AI Projects</strong>
+          <svg aria-hidden="true"><use href="#i-play"/></svg>
+        </a>
+      </div>
+      <a class="inline" href="https://www.youtube.com/@N-FinitDevLab" target="_blank" rel="noopener">Visit the channel <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+  </section>
+
+  <section class="station" id="contact" aria-labelledby="contact-heading">
+    <div class="copy">
+      <div class="kicker"><svg aria-hidden="true"><use href="#i-print"/></svg> 3D printing workspace</div>
+      <h2 id="contact-heading">Let’s <em>build.</em></h2>
+      <p>Tell us about your project. Start with a free 30-minute discovery call.</p>
+      <div class="form-card">
         <div id="form-wrap">
           <div class="use-type-toggle" role="group" aria-label="Use type">
             <span class="toggle-pill" aria-hidden="true"></span>
@@ -972,51 +255,267 @@
           </p>
         </div>
       </div>
-
+      <footer>© 2026 N-Finit Development LLC · Virginia, USA<br>Independent software developer. Not affiliated with Microsoft.</footer>
     </div>
+  </section>
+</main>
+
+<div class="tour-controls">
+  <a id="explore" href="#services"><span class="mouse"></span><span>Scroll to explore</span></a>
+  <nav class="dock" aria-label="Lab workspaces">
+    <a href="#hero" aria-label="Home — Lab exterior" data-tip="Home"><svg aria-hidden="true"><use href="#i-home"/></svg></a>
+    <a href="#services" aria-label="Services — Coding workspace" data-tip="Services"><svg aria-hidden="true"><use href="#i-code"/></svg></a>
+    <a href="#portfolio" aria-label="Portfolio — Robotics workspace" data-tip="Portfolio"><svg aria-hidden="true"><use href="#i-robot"/></svg></a>
+    <a href="#about" aria-label="About — VR workspace" data-tip="About"><svg aria-hidden="true"><use href="#i-vr"/></svg></a>
+    <a href="#why-n-finit" aria-label="Why N-Finit — AI workspace" data-tip="Why N-Finit"><svg aria-hidden="true"><use href="#i-ai"/></svg></a>
+    <a href="#youtube" aria-label="YouTube — N-Finit Dev Lab" data-tip="YouTube"><svg aria-hidden="true"><use href="#i-youtube"/></svg></a>
+    <a href="#contact" aria-label="Contact — 3D printing workspace" data-tip="Contact"><svg aria-hidden="true"><use href="#i-print"/></svg></a>
+  </nav>
+  <div class="playback">
+    <button id="sound" aria-pressed="false" aria-label="Ambient sound">
+      <span class="wave"><i></i><i></i><i></i><i></i><i></i></span>
+      <span>Sound off</span>
+    </button>
+    <button id="motion" aria-label="Pause animations" title="Pause animations">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12m6-12v12"/></svg>
+    </button>
   </div>
-</section>
+</div>
 
-
-<!-- ═══════════════════════════════════════════════════
-     FOOTER
-═══════════════════════════════════════════════════ -->
-<footer aria-label="Site footer">
-  <div class="wrap">
-    <div class="foot-mark" aria-hidden="true">N-FINIT</div>
-
-    <div class="foot-grid">
-      <div>
-        <img src="N-FNIT%20Logo.png?v=2" alt="N-FINIT DEVELOPMENT" />
-        <p class="foot-tag">
-          To empower organizations with AI-enhanced, purpose-built software — delivered simply, securely, and affordably.
-        </p>
-      </div>
-
-      <nav aria-label="Footer navigation" class="foot-links">
-        <a href="#services"    class="foot-link">Services</a>
-        <a href="#portfolio"   class="foot-link">Portfolio</a>
-        <a href="products.html" class="foot-link">Products</a>
-        <a href="#about"       class="foot-link">About</a>
-        <a href="#why-n-finit" class="foot-link">Why N-FINIT</a>
-        <a href="#contact"     class="foot-link">Contact</a>
-      </nav>
-
-      <p class="foot-copy">
-        © 2026 N-FINIT DEVELOPMENT<br />
-        Virginia<br />
-        All Rights Reserved
-      </p>
-    </div>
-
-    <p class="foot-legal">
-      N-FINIT DEVELOPMENT is an independent software development company and is not affiliated with Microsoft Corporation.
-    </p>
+<dialog class="panel cinema channel-player" aria-labelledby="episode-title">
+  <div class="panel-heading">
+    <h2 id="episode-title">N-Finit Dev Lab</h2>
+    <button aria-label="Close" data-close><svg aria-hidden="true"><use href="#i-close"/></svg></button>
   </div>
-</footer>
+  <iframe title="N-Finit Dev Lab video" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  <a class="inline" href="https://www.youtube.com/@N-FinitDevLab" target="_blank" rel="noopener">Watch on YouTube <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+</dialog>
 
+<dialog class="panel cinema" id="intro-video" aria-labelledby="intro-video-title">
+  <div class="panel-heading">
+    <h2 id="intro-video-title">Meet N-Finit</h2>
+    <button aria-label="Close" data-close><svg aria-hidden="true"><use href="#i-close"/></svg></button>
+  </div>
+  <video
+    class="intro-video"
+    src="N-Finit%20Development%20LLC%20vid.mp4"
+    controls
+    preload="none"
+    playsinline
+    aria-label="N-Finit Development LLC company overview video">
+  </video>
+</dialog>
 
-<script src="assets/js/site.js?v=1"></script>
+<dialog class="panel " id="service-0" aria-labelledby="service-0-title">
+  <div class="panel-heading">
+    <h2 id="service-0-title">Power Platform applications</h2>
+    <button aria-label="Close" data-close><svg aria-hidden="true"><use href="#i-close"/></svg></button>
+  </div>
+  <p class="card-text">
+    Power Apps (Canvas &amp; Model-Driven), Power Automate workflows, Power BI dashboards, Dataverse &amp; SharePoint integration — enhanced with AI Builder and Copilot-connected automation. Built inside your Microsoft&nbsp;365 environment. <strong>No new software to install.</strong>
+  </p>
+  <div class="tags">
+    <span class="tag-pill">Power Apps</span>
+    <span class="tag-pill">Power Automate</span>
+    <span class="tag-pill">AI Builder</span>
+    <span class="tag-pill">Power BI</span>
+    <span class="tag-pill">Dataverse</span>
+    <span class="tag-pill">SharePoint</span>
+  </div>
+</dialog>
+
+<dialog class="panel " id="service-1" aria-labelledby="service-1-title">
+  <div class="panel-heading">
+    <h2 id="service-1-title">Secure web apps</h2>
+    <button aria-label="Close" data-close><svg aria-hidden="true"><use href="#i-close"/></svg></button>
+  </div>
+  <p class="card-text">
+    Custom HTML/CSS/JavaScript apps secured with Microsoft Authentication Library — including LLM-powered agent interfaces connected to your business data. Deployed as SharePoint-hosted pages or Azure Static Web Apps inside your tenant. <strong>Only your team can access them.</strong>
+  </p>
+  <div class="tags">
+    <span class="tag-pill">MSAL</span>
+    <span class="tag-pill">Entra ID</span>
+    <span class="tag-pill">LLM Agents</span>
+    <span class="tag-pill">Azure Static Web Apps</span>
+    <span class="tag-pill">SharePoint</span>
+  </div>
+</dialog>
+
+<dialog class="panel " id="service-2" aria-labelledby="service-2-title">
+  <div class="panel-heading">
+    <h2 id="service-2-title">Website development</h2>
+    <button aria-label="Close" data-close><svg aria-hidden="true"><use href="#i-close"/></svg></button>
+  </div>
+  <p class="card-text">
+    Custom brochure sites, business websites, and government-oriented web portals. Static or CMS-powered, GitHub-hosted or self-hosted. Built with clean code, fast load times, and WCAG accessibility compliance. <strong>Developer-grade quality. Lean overhead pricing.</strong>
+  </p>
+  <div class="tags">
+    <span class="tag-pill">Static Sites</span>
+    <span class="tag-pill">GitHub Pages</span>
+    <span class="tag-pill">WCAG</span>
+    <span class="tag-pill">SEO</span>
+  </div>
+</dialog>
+
+<dialog class="panel " id="service-3" aria-labelledby="service-3-title">
+  <div class="panel-heading">
+    <h2 id="service-3-title">AI agents &amp; automation</h2>
+    <button aria-label="Close" data-close><svg aria-hidden="true"><use href="#i-close"/></svg></button>
+  </div>
+  <p class="card-text">
+    We embed AI into your Microsoft&nbsp;365 solutions — not as a bolt-on, but as part of how your apps work. Every implementation stays inside your tenant with the security and control your organization requires.
+  </p>
+  <ul class="svc-list">
+    <li><strong>AI-Integrated Workflows</strong> — Intelligent intake, routing, and decision automation with Power Automate and AI Builder</li>
+    <li><strong>AI Agent Applications</strong> — Custom MSAL-secured apps with LLM-powered assistants tailored to your processes</li>
+    <li><strong>Automation-Driven Accuracy</strong> — Document parsing, validation, and structured data extraction that reduces manual errors</li>
+  </ul>
+  <div class="tags">
+    <span class="tag-pill">Azure OpenAI</span>
+    <span class="tag-pill">Copilot Studio</span>
+    <span class="tag-pill">Semantic Kernel</span>
+    <span class="tag-pill">RAG Pipelines</span>
+    <span class="tag-pill">LangChain</span>
+  </div>
+</dialog>
+
+<dialog class="panel " id="tech-stack" aria-labelledby="tech-stack-title">
+  <div class="panel-heading">
+    <h2 id="tech-stack-title">Technology stack</h2>
+    <button aria-label="Close" data-close><svg aria-hidden="true"><use href="#i-close"/></svg></button>
+  </div>
+  <h3>Microsoft Platform</h3>
+  <p>The foundation every solution is built on — native to your Microsoft&nbsp;365 environment.</p>
+  <div class="stack-tags">
+    <span class="tag-pill">Power Apps</span>
+    <span class="tag-pill">Power Automate</span>
+    <span class="tag-pill">Power BI</span>
+    <span class="tag-pill">Dataverse</span>
+    <span class="tag-pill">SharePoint</span>
+    <span class="tag-pill">Microsoft Graph</span>
+    <span class="tag-pill">Azure Static Web Apps</span>
+  </div>
+  <h3>AI Frameworks &amp; Agents</h3>
+  <p>LLM-powered capabilities integrated responsibly — with your data staying in your control.</p>
+  <div class="stack-tags">
+    <span class="tag-pill">Azure OpenAI</span>
+    <span class="tag-pill">Copilot Studio</span>
+    <span class="tag-pill">AI Builder</span>
+    <span class="tag-pill">Semantic Kernel</span>
+    <span class="tag-pill">LangChain</span>
+    <span class="tag-pill">LLM Agents</span>
+    <span class="tag-pill">RAG Pipelines</span>
+    <span class="tag-pill">Prompt Engineering</span>
+  </div>
+  <h3>Integration &amp; Security Patterns</h3>
+  <p>Enterprise-grade authentication, data access, and workflow connectivity built in from day one.</p>
+  <div class="stack-tags">
+    <span class="tag-pill">MSAL / Entra ID</span>
+    <span class="tag-pill">SharePoint Lists</span>
+    <span class="tag-pill">REST APIs</span>
+    <span class="tag-pill">Webhooks</span>
+    <span class="tag-pill">Event-Driven Flows</span>
+    <span class="tag-pill">OAuth 2.0</span>
+    <span class="tag-pill">Tenant Isolation</span>
+  </div>
+</dialog>
+
+<dialog class="panel cinema" id="demo-0" aria-labelledby="demo-0-title">
+  <div class="panel-heading">
+    <h2 id="demo-0-title">Jeopardy employee engagement</h2>
+    <button aria-label="Close" data-close><svg aria-hidden="true"><use href="#i-close"/></svg></button>
+  </div>
+  <video src="DemoJeopardyApp.mp4" controls preload="none" playsinline aria-label="Demo: Jeopardy Employee Engagement App"></video>
+  <p class="card-text">
+    A custom web application that brings real-time, interactive Jeopardy-style gameplay to employee engagement events. Features a live real-time database so every buzz-in and score update is instantly synced across all players.
+  </p>
+  <div class="tags">
+    <span class="tag-pill">Web App</span>
+    <span class="tag-pill">Real-Time Database</span>
+    <span class="tag-pill">Employee Engagement</span>
+  </div>
+</dialog>
+
+<dialog class="panel cinema" id="demo-1" aria-labelledby="demo-1-title">
+  <div class="panel-heading">
+    <h2 id="demo-1-title">Map Plot</h2>
+    <button aria-label="Close" data-close><svg aria-hidden="true"><use href="#i-close"/></svg></button>
+  </div>
+  <video src="DemoMapPlotApp.mp4" controls preload="none" playsinline aria-label="Demo: Map Plot App"></video>
+  <p class="card-text">
+    A custom web application for fun, interactive employee engagement activities like ice breakers. Participants plot their locations on a live map in real-time, with a shared database keeping everyone in sync instantly.
+  </p>
+  <div class="tags">
+    <span class="tag-pill">Web App</span>
+    <span class="tag-pill">Real-Time Database</span>
+    <span class="tag-pill">Employee Engagement</span>
+  </div>
+</dialog>
+
+<dialog class="panel cinema" id="demo-2" aria-labelledby="demo-2-title">
+  <div class="panel-heading">
+    <h2 id="demo-2-title">Service request app</h2>
+    <button aria-label="Close" data-close><svg aria-hidden="true"><use href="#i-close"/></svg></button>
+  </div>
+  <video src="DemoServiceRequestApp.mp4" controls preload="none" playsinline aria-label="Demo: Service Request App"></video>
+  <p class="card-text">
+    Available as both a web application and a Power App. Secured with MSAL / Entra ID authentication and powered by a SharePoint List data source &mdash; giving your team a clean, structured way to submit, route, and track service requests without a single email chain.
+  </p>
+  <div class="tags">
+    <span class="tag-pill">Web App</span>
+    <span class="tag-pill">Power Apps</span>
+    <span class="tag-pill">MSAL</span>
+    <span class="tag-pill">SharePoint List</span>
+  </div>
+</dialog>
+
+<dialog class="panel cinema" id="demo-3" aria-labelledby="demo-3-title">
+  <div class="panel-heading">
+    <h2 id="demo-3-title">Taekwondo student management</h2>
+    <button aria-label="Close" data-close><svg aria-hidden="true"><use href="#i-close"/></svg></button>
+  </div>
+  <video src="DemoTaekwondoStudentManagementApp.mp4" controls preload="none" playsinline aria-label="Demo: Taekwondo Student Management App"></video>
+  <p class="card-text">
+    A purpose-built web application for martial arts schools to manage student records, belt ranks, and attendance. Streamlines class administration so instructors can focus on teaching, not paperwork.
+  </p>
+  <div class="tags">
+    <span class="tag-pill">Web App</span>
+    <span class="tag-pill">Student Management</span>
+    <span class="tag-pill">Small Business</span>
+  </div>
+</dialog>
+
+<dialog class="panel " id="clients" aria-labelledby="clients-title">
+  <div class="panel-heading">
+    <h2 id="clients-title">Who we serve</h2>
+    <button aria-label="Close" data-close><svg aria-hidden="true"><use href="#i-close"/></svg></button>
+  </div>
+  <h3>Small Businesses</h3>
+  <p>10–200 employees using Microsoft 365 who need custom workflows and tools without enterprise price tags.</p>
+  <h3>Nonprofits</h3>
+  <p>Limited IT budgets with big operational needs. We help nonprofits automate manual processes and maximize their M365 investment.</p>
+  <h3>Government Contractors</h3>
+  <p>Secure, compliant, tenant-hosted tooling for organizations operating under strict data governance requirements.</p>
+  <h3>Professional Services</h3>
+  <p>Law, accounting, and consulting firms who need purpose-built tools that match their exact workflows — not the other way around.</p>
+</dialog>
+
+<dialog class="panel " id="how-it-works" aria-labelledby="how-it-works-title">
+  <div class="panel-heading">
+    <h2 id="how-it-works-title">From discovery to delivery</h2>
+    <button aria-label="Close" data-close><svg aria-hidden="true"><use href="#i-close"/></svg></button>
+  </div>
+  <ol>
+    <li><b>Discovery</b> Free 30-min call to scope your needs</li>
+    <li><b>Design</b> Wireframes &amp; fixed-price proposal</li>
+    <li><b>Build</b> Development with regular check-ins</li>
+    <li><b>Test</b> UAT with your team in staging</li>
+    <li><b>Deploy</b> Live release to your tenant</li>
+    <li><b>Train</b> Live training for your users</li>
+    <li><b>Handoff</b> Docs, source files, full ownership</li>
+  </ol>
+</dialog>
+
 <script src="assets/js/reviews.js?v=4"></script>
 
 <!-- ═══════════════════════════════════════════════════
