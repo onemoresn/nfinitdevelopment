@@ -29,6 +29,7 @@
   const shots = all('.shot:not(.threshold)');
   const room = $('.threshold');
   const developer = $('.developer');
+  const greeting = $('#greeting');
   const hand = $('#hand');
   const explore = $('#explore');
   const motion = $('#motion');
@@ -142,7 +143,8 @@
       const push = t / .55;
       const zoom = 1 + 3.8 * push ** 2.2;
       show(shots[0], `scale(${zoom}) translate(-${push * 3}%, -${push * 7}%)`);
-      developer.style.transform = `translateX(${push * 35}%) scale(${1 + push * .65})`;
+      developer.style.transform = developer.classList.contains('composite') ? '' :
+        `translateX(${push * 35}%) scale(${1 + push * .65})`;
     }
     if (t > .28 && t < .89) {
       const through = ease((t - .28) / .27);
@@ -328,13 +330,34 @@ start(workspace).then(() => {
     $('.motes').append(light);
   }
 
+  // Some browsers decode VP9 but discard its alpha channel. Check one clear
+  // corner before swapping out the still so a black rectangle never appears.
+  greeting.addEventListener('playing', () => {
+    if (developer.classList.contains('ready')) return;
+    const fallback = greeting.querySelector('source[type="video/mp4"]').src;
+    if (greeting.currentSrc !== fallback) {
+      const sample = document.createElement('canvas').getContext('2d');
+      sample.drawImage(greeting, 0, 0, 1, 1, 0, 0, 1, 1);
+      if (sample.getImageData(0, 0, 1, 1).data[3] !== 0) {
+        greeting.src = fallback;
+        updatePlayback();
+        return;
+      }
+    }
+    developer.classList.toggle('composite', greeting.currentSrc === fallback);
+    developer.classList.add('ready');
+  });
+  greeting.addEventListener('error', () => developer.classList.remove('ready', 'composite'));
+
   function updatePlayback() {
     const hidden = document.hidden || !!$('dialog[open]');
     const playing = !hidden && !paused;
     cancelAnimationFrame(effectFrame);
     if (playing && effects[stations[current].id]) effectFrame = requestAnimationFrame(animate);
-    if (playing && shots[current]?.contains(hand)) hand.play().catch(() => {});
-    else hand.pause();
+    for (const clip of [greeting, hand]) {
+      if (playing && shots[current]?.contains(clip)) clip.play().catch(() => {});
+      else clip.pause();
+    }
     if (audio) {
       const enabled = sound.getAttribute('aria-pressed') === 'true';
       if (!hidden && enabled) audio.resume();

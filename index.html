@@ -29,8 +29,8 @@
   <script>document.documentElement.classList.add('js');</script>
 
   <link rel="preload" href="assets/lab/space-grotesk.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="assets/css/lab.css" />
-  <script defer src="assets/js/lab.js"></script>
+  <link rel="stylesheet" href="assets/css/lab.css?v=2" />
+  <script defer src="assets/js/lab.js?v=2"></script>
 </head>
 <body class="lab-tour">
 <header class="lab-bar">
@@ -73,7 +73,13 @@
     <div class="frame">
       <img src="assets/lab/entry.jpg" fetchpriority="high" alt="">
       <div class="motes"></div>
-      <img class="developer" src="assets/lab/developer.webp" fetchpriority="high" alt="">
+      <div class="developer">
+        <img src="assets/lab/developer.webp" fetchpriority="high" alt="">
+        <video id="greeting" muted playsinline loop preload="none" tabindex="-1">
+          <source src="assets/lab/greeting.webm" type="video/webm; codecs=vp9">
+          <source src="assets/lab/greeting.mp4" type="video/mp4">
+        </video>
+      </div>
     </div>
   </div>
   <div class="shot threshold"><div class="frame"><img src="assets/lab/inside.jpg" alt=""></div></div>
